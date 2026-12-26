@@ -1,0 +1,6 @@
+{
+  "name": "Creator Paisa",
+  "description": "Mobile-first video and Shorts platform with 5-stage creation flow, camera recorder, gallery picker, editor, and publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

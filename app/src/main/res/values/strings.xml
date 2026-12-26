@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Creator Paisa</string>
+    <string name="tagline">Watch &amp; Share Videos</string>
+    <string name="monetization_unavailable">Monetization is currently unavailable in preview mode.</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-5121903007168406~6217655940</string>
+    <string name="admob_banner_ad_unit_id" translatable="false">ca-app-pub-5121903007168406/6026087253</string>
+    <string name="admob_inline_banner_ad_unit_id" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
+    <string name="admob_interstitial_ad_unit_id" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="admob_shorts_interstitial_ad_unit_id" translatable="false">ca-app-pub-5121903007168406/9876543210</string>
+    <string name="admob_rewarded_ad_unit_id" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+    <string name="admob_app_open_ad_unit_id" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+    <string name="admob_banner_preview_label">AdMob Banner Preview (320x50) • Test/Preview Mode</string>
+</resources>
